@@ -22,6 +22,7 @@ File: creating-files-data-and-name.py
 # in Darknet framework
 
 
+import utils.session
 """
 Start of:
 Setting up full path to directory with labelled images
